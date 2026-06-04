@@ -17,6 +17,12 @@ Many useful open-source projects are maintained by one or two people. The work i
 With [uv](https://docs.astral.sh/uv/):
 
 ```bash
+uvx --from git+https://github.com/linalove770-commits/maintainer-proof maintainer-proof https://github.com/OWNER/REPO --out maintainer-proof-output
+```
+
+If the package is installed from PyPI later, this shorter form will work:
+
+```bash
 uvx maintainer-proof https://github.com/OWNER/REPO --out maintainer-proof-output
 ```
 
