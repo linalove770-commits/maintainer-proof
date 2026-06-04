@@ -1,0 +1,117 @@
+{
+  "tool": "maintainer-proof",
+  "version": "0.1.0",
+  "generated_at": "2026-06-04T22:32:02.933649+00:00",
+  "repo": {
+    "owner": "example-maintainer",
+    "name": "widget-cli",
+    "slug": "example-maintainer/widget-cli",
+    "description": "A fast, friendly command-line tool for managing widgets.",
+    "html_url": "https://github.com/example-maintainer/widget-cli",
+    "homepage": "https://widget-cli.example.dev",
+    "language": "Python",
+    "stars": 342,
+    "forks": 28,
+    "watchers": 15,
+    "open_issues": 12,
+    "license_name": "MIT License",
+    "license_spdx": "MIT",
+    "topics": [
+      "cli",
+      "python",
+      "developer-tools",
+      "automation"
+    ],
+    "default_branch": "main",
+    "created_at": "2022-03-17T22:32:02.913340+00:00",
+    "updated_at": "2026-05-19T22:32:02.913340+00:00",
+    "pushed_at": "2026-05-19T22:32:02.913340+00:00",
+    "days_since_push": 16,
+    "latest_release": "v1.4.0",
+    "latest_release_url": "https://github.com/example-maintainer/widget-cli/releases/tag/v1.4.0",
+    "contributors_count": 6,
+    "has_readme": true,
+    "has_ci": true,
+    "archived": false
+  },
+  "health": {
+    "total": 100,
+    "max": 100,
+    "percent": 100,
+    "grade": "A",
+    "factors": [
+      {
+        "key": "license",
+        "label": "License present",
+        "points": 15,
+        "awarded": true,
+        "earned": 15,
+        "detail": "MIT License"
+      },
+      {
+        "key": "readme",
+        "label": "README present",
+        "points": 15,
+        "awarded": true,
+        "earned": 15,
+        "detail": "README found"
+      },
+      {
+        "key": "recent_push",
+        "label": "Recent activity (<= 90 days)",
+        "points": 20,
+        "awarded": true,
+        "earned": 20,
+        "detail": "Last push 16 days ago"
+      },
+      {
+        "key": "release",
+        "label": "At least one release",
+        "points": 15,
+        "awarded": true,
+        "earned": 15,
+        "detail": "v1.4.0"
+      },
+      {
+        "key": "contributors",
+        "label": "More than one contributor",
+        "points": 10,
+        "awarded": true,
+        "earned": 10,
+        "detail": "6 contributors"
+      },
+      {
+        "key": "topics",
+        "label": "Topics set",
+        "points": 5,
+        "awarded": true,
+        "earned": 5,
+        "detail": "cli, python, developer-tools, automation"
+      },
+      {
+        "key": "description",
+        "label": "Description present",
+        "points": 5,
+        "awarded": true,
+        "earned": 5,
+        "detail": "A fast, friendly command-line tool for managing widgets."
+      },
+      {
+        "key": "ci",
+        "label": "CI workflows present",
+        "points": 10,
+        "awarded": true,
+        "earned": 10,
+        "detail": "Workflows found"
+      },
+      {
+        "key": "issues",
+        "label": "Issue tracker in use",
+        "points": 5,
+        "awarded": true,
+        "earned": 5,
+        "detail": "12 open issues"
+      }
+    ]
+  }
+}

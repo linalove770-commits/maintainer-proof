@@ -1,0 +1,58 @@
+[project]
+name = "maintainer-proof"
+version = "0.1.0"
+description = "Generate OSS evidence packs from GitHub repositories for support, credits, and grant applications."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "maintainer-proof contributors" }]
+keywords = ["open-source", "maintainers", "github", "cli", "oss-sustainability"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+  "typer>=0.12",
+  "httpx>=0.27",
+  "rich>=13.7",
+  "jinja2>=3.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/OWNER/maintainer-proof"
+Repository = "https://github.com/OWNER/maintainer-proof"
+Issues = "https://github.com/OWNER/maintainer-proof/issues"
+
+[project.scripts]
+maintainer-proof = "maintainer_proof.cli:run"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maintainer_proof"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Typer uses function calls (Option/Argument) as parameter defaults by design.
+extend-immutable-calls = ["typer.Argument", "typer.Option"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
