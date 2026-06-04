@@ -20,4 +20,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Rich terminal summary.
 - Test suite (parsing, health scoring, rendering, CLI) and GitHub Actions CI.
 
-[0.1.0]: https://github.com/OWNER/maintainer-proof/releases/tag/v0.1.0
+[0.1.0]: https://github.com/linalove770-commits/maintainer-proof/releases/tag/v0.1.0

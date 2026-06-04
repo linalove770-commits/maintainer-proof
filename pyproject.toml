@@ -25,9 +25,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/OWNER/maintainer-proof"
-Repository = "https://github.com/OWNER/maintainer-proof"
-Issues = "https://github.com/OWNER/maintainer-proof/issues"
+Homepage = "https://github.com/linalove770-commits/maintainer-proof"
+Repository = "https://github.com/linalove770-commits/maintainer-proof"
+Issues = "https://github.com/linalove770-commits/maintainer-proof/issues"
 
 [project.scripts]
 maintainer-proof = "maintainer_proof.cli:run"

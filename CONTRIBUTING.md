@@ -8,7 +8,7 @@ sizes are welcome — bug reports, docs, tests, and features.
 This project uses [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/OWNER/maintainer-proof
+git clone https://github.com/linalove770-commits/maintainer-proof
 cd maintainer-proof
 uv sync --extra dev
 ```
